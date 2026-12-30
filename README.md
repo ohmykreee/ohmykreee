@@ -282,8 +282,9 @@ bADEgMGkUDMhfJot6vSzI1Z1erRKg/tZwaaIyVTMzV1tAYN2UOuZc9jg7hA7JRV5
 </details>
 
 ### Support me ❤❤❤
-- Afdian: [TurboKre](https://afdian.com/a/turbokre)
-- Ko-fi: [TurboKre](https://ko-fi.com/turbokre)
+- [![afdian](https://img.shields.io/badge/Support%20me%20on%20Afdian-946CE6?style=flat&logo=afdian&logoColor=white)](https://afdian.com/a/turbokre)
+- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/turbokre)
+
 
 <!--
 **ohmykreee/ohmykreee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
