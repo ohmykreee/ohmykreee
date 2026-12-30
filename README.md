@@ -283,6 +283,7 @@ bADEgMGkUDMhfJot6vSzI1Z1erRKg/tZwaaIyVTMzV1tAYN2UOuZc9jg7hA7JRV5
 
 ### Support me ❤❤❤
 - Afdian: [TurboKre](https://afdian.com/a/turbokre)
+- Ko-fi [TurboKre](https://ko-fi.com/turbokre)
 
 <!--
 **ohmykreee/ohmykreee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
